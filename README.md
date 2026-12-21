@@ -15,3 +15,5 @@
  [1]: https://hacpai.com/b3log
  [2]: http://typecho.org/
  [3]: https://hacpai.com/
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
