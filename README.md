@@ -11,7 +11,6 @@
 
 ###### Plugin License
 > Copyright © 2016 [DT27](https://dt27.org)  
-> License: [GNU General Public License v3.0](http://www.gnu.org/licenses/gpl-3.0.html)
  [1]: https://hacpai.com/b3log
  [2]: http://typecho.org/
  [3]: https://hacpai.com/
